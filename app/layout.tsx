@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ClerkProvider, SignInButton, SignUpButton,SignedIn, SignedOut, UserButton  } from "@clerk/nextjs";
+import NavBar from "./components/NavBar";
 
 
 const geistSans = Geist({
@@ -39,9 +40,11 @@ export default function RootLayout({
                 </button>
             </SignUpButton>
           </SignedOut>
-          
+          <SignedIn><NavBar/></SignedIn>
 
         </header>
+        
+        
         {children}
       </body>
     </html>

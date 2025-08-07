@@ -1,1 +1,6 @@
 @import "tailwindcss";
+
+body{
+    background-color: rgba(62, 97, 137, 0.752);
+    text-transform: capitalize;
+}

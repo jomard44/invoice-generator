@@ -18,6 +18,9 @@ export default function NavBar() {
             <Link href="/invoices">invoices</Link>
           </li>
           <li className="hover:text-blue-300 hover:text-xl hover:border-b-3 border-blue-600">
+            <Link href="/clients">clients</Link>
+          </li>
+          <li className="hover:text-blue-300 hover:text-xl hover:border-b-3 border-blue-600">
             <Link href="/settings">sttings</Link>
           </li>
           <li>
