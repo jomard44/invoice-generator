@@ -3,6 +3,7 @@ import { redirect } from "next/dist/server/api-utils";
 import Link from "next/link";
 
 
+
 export default async function Clients() {
 
   const supabase = await createClient();
@@ -24,6 +25,7 @@ export default async function Clients() {
             <div className="flex gap-3 items-baseline" key={client.id}>
               <h2 className=" font-semibold">name:{client.name}</h2>
               <p className="text-gray-600">email:{client.email}</p>
+              <Link href={`/clients/edit/${client.id}`}>eddit</Link>
             </div> 
           );
         })
